@@ -1,7 +1,33 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AlvinChannelTV.az" tvg-logo="" group-title="General",Alvin Channel TV (360p) [Not 24/7]
 https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="ARB24.az" tvg-logo="" group-title="News",ARB 24
+https://operativmm.az/tvs/arb24/stream/index.m3u8
+#EXTINF:-1 tvg-id="AyazTV.az" tvg-logo="" group-title="General",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 #EXTINF:-1 tvg-id="AzStarTV.ca" tvg-logo="" group-title="General",Az Star TV (1080p)
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ELTV.az" tvg-logo="" group-title="General",EL TV (260p)
-http://85.132.53.162:1935/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="AzTV.az" tvg-logo="" group-title="General",Az TV
+https://operativmm.az/tvs/az/stream9/index.m3u8
+#EXTINF:-1 tvg-id="AzadTV.az" tvg-logo="" group-title="General",Azad TV HD
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
+#EXTINF:-1 tvg-id="WestAzerbaijanTV.ir" tvg-logo="" group-title="General",Azerbaijan Gharbi (576p)
+https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BakuTV.az" tvg-logo="" group-title="News",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+#EXTINF:-1 tvg-id="ELTV.az" tvg-logo="" group-title="General",EL TV [Not 24/7]
+https://live.eltv.az/live/eltv/playlist.m3u8
+#EXTINF:-1 tvg-id="KanalS.az" tvg-logo="" group-title="General",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-id="KapazTV.az" tvg-logo="" group-title="News",Kapaz TV [Geo-blocked]
+http://85.132.78.122:8050/hls/stream/index.m3u8
+#EXTINF:-1 tvg-id="KNMusicTV.az" tvg-logo="" group-title="Music",KN Music TV
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 tvg-id="SesTV.az" tvg-logo="" group-title="General",Ses TV [Geo-blocked]
+http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
+#EXTINF:-1 tvg-id="ShowPlusTV.az" tvg-logo="" group-title="Entertainment",Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="SpaceTV.az" tvg-logo="" group-title="General",Space TV
+https://operativmm.az/tvs/space/stream8/index.m3u8
+#EXTINF:-1 tvg-id="VilayetTV.az" tvg-logo="" group-title="General",Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8

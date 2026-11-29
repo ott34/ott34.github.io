@@ -1,3 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="Badakhshon.tj" tvg-logo="" group-title="General",Badakhshon (576p)
+http://185.121.1.163:8083/Badakhshon/index.m3u8
+#EXTINF:-1 tvg-id="DushanbeHD.tj" tvg-logo="" group-title="General",Dushanbe HD (1080p)
+http://185.121.1.163:8083/DushanbeHD/index.m3u8
+#EXTINF:-1 tvg-id="Futbol.tj" tvg-logo="" group-title="Sports",Futbol (1080p)
+http://185.121.1.163:8083/FootballHD/index.m3u8
 #EXTINF:-1 tvg-id="PamirTV.ca" tvg-logo="" group-title="Culture;Music",Pamir TV (1080p) [Not 24/7]
 http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8
