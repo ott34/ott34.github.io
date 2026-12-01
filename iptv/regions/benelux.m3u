@@ -7,6 +7,8 @@ https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b42
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="A1TV.nl" tvg-logo="" group-title="General",A1 TV (1080p) [Not 24/7]
 https://stream.a1mediagroep.nl/hls/a1tv.m3u8
+#EXTINF:-1 tvg-id="ACTV.be" tvg-logo="" group-title="General",ACTV (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="AltenaTV.nl" tvg-logo="" group-title="Undefined",Altena TV (720p)
 https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8
 #EXTINF:-1 tvg-id="apartTV.lu" tvg-logo="" group-title="Business;Culture;Lifestyle",apart TV (1080p)
@@ -17,6 +19,8 @@ https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8
 https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
 #EXTINF:-1 tvg-id="BEATTV.nl" tvg-logo="" group-title="Entertainment;Music",BE@TTV (1080p)
 https://tv.beatfm.nl/live.m3u8
+#EXTINF:-1 tvg-id="BelgianFederalParliament.be" tvg-logo="" group-title="Legislative",Belgian Federal Parliament (720p) [Not 24/7]
+http://livestream.parolis.be:1935/live/PLN_NL/playlist.m3u8
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl" tvg-logo="" group-title="Undefined",BNR Nieuwsradio (720p) [Geo-blocked]
 https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
 #EXTINF:-1 tvg-id="Bouke.be" tvg-logo="" group-title="Undefined",Bouke (504p)
@@ -29,8 +33,6 @@ https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="DanceTelevision.nl" tvg-logo="" group-title="Music",Dance Television (1080p)
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-logo="" group-title="Kids",Disney Channel
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/11741266772bc970bcdea5
 #EXTINF:-1 tvg-id="DisneyChannel.de" tvg-logo="" group-title="Kids",Disney Channel (576p)
 https://s6.hopslan.com/disneyX/index.m3u8
 #EXTINF:-1 tvg-id="DitisHelmond.nl" tvg-logo="" group-title="General",Dit is Helmond (480p)
@@ -107,8 +109,6 @@ https://live.vrtcdn.be/groupa/live/1718328a-5c53-410d-87ec-d8db68124cfc/live.ism
 https://odmedia-mojitv-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="Undefined",Mojitv (720p)
 https://odmedia-mojitv-1-be.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MTV.nl" tvg-logo="" group-title="Entertainment",MTV
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://vavoo.to/vavoo-iptv/play/8342374230cdd9e7b7646
 #EXTINF:-1 tvg-id="MTV.fr" tvg-logo="" group-title="Entertainment",MTV (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NH.nl" tvg-logo="" group-title="General;News",NH Niews (1080p)
@@ -117,8 +117,6 @@ https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&prot
 https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 #EXTINF:-1 tvg-id="NickelodeonFlanders.be" tvg-logo="" group-title="Kids",Nickelodeon Flanders
 http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
-#EXTINF:-1 tvg-id="Nickelodeon.nl" tvg-logo="" group-title="Kids",Nickelodeon HD (1080i)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https://geil.to/live/play/3652339071
 #EXTINF:-1 tvg-id="NOOSTV.nl" tvg-logo="" group-title="General",NOOS TV (720p)
 https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Notele.be" tvg-logo="" group-title="General",Notele (576p) [Not 24/7]
@@ -267,6 +265,10 @@ https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.ism
 https://d591ovpa48r6h.cloudfront.net/nlpo/clr-nlpo/studio040tv/index.m3u8
 #EXTINF:-1 tvg-id="StudioRheden.nl" tvg-logo="" group-title="Undefined",Studio Rheden (1080p)
 https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
+#EXTINF:-1 tvg-id="TeleMB.be" tvg-logo="" group-title="Undefined",Tele MB (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
+#EXTINF:-1 tvg-id="Telesambre.be" tvg-logo="" group-title="Undefined",Telesambre (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 #EXTINF:-1 tvg-id="TheChatShowChannel.uk" tvg-logo="" group-title="Comedy;Series",The Chat Show Channel (1080p)
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Tipik.be" tvg-logo="" group-title="Undefined",Tipik (1080p)
@@ -277,6 +279,8 @@ https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVEllef.nl" tvg-logo="" group-title="Undefined",TV Ellef (1080p)
 http://cdn22.streampartner.nl/tvellef/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="TVLux.be" tvg-logo="" group-title="Undefined",TV Lux (504p)
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8
 #EXTINF:-1 tvg-id="UStad.nl" tvg-logo="" group-title="Undefined",UStad (1080p)
 http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="VechtdalTV.nl" tvg-logo="" group-title="Undefined",Vechtdal TV (480p)
