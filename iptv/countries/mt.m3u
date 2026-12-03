@@ -5,6 +5,8 @@ https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
 https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive.us" tvg-logo="" group-title="News",ABC News Live (720p)
 https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
+#EXTINF:-1 tvg-id="AbejalesTV.ve" tvg-logo="" group-title="Entertainment",AbejalesTV (720p)
+https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8
 #EXTINF:-1 tvg-id="ArirangUN.kr" tvg-logo="" group-title="News",Arirang TV UN (1080p)
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AutenticHistory.de" tvg-logo="" group-title="Documentary",Autentic History (1080p)
@@ -150,8 +152,6 @@ https://live.nowtelly.com/now_spanish/live/playlist.m3u8
 https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
 #EXTINF:-1 tvg-id="NuestraTeleInternacional.co" tvg-logo="" group-title="General",Nuestra Tele Internacional (1080p)
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
-#EXTINF:-1 tvg-id="One.mt" tvg-logo="" group-title="General",One
-https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 #EXTINF:-1 tvg-id="PeaceTVEnglish.ae" tvg-logo="" group-title="Religious",Peace TV English (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 tvg-id="PeerTVAltoAdige.it" tvg-logo="" group-title="Outdoor;Travel",Peer TV Alto Adige (1280p)
@@ -203,8 +203,6 @@ https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 #EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-logo="" group-title="General",TV5Monde Europe (576i)
 https://hls01ns.antenaplay.ro/hls/tv5-monde-europe-sd/index.m3u8
-#EXTINF:-1 tvg-id="TV1000RussianKinoGlobal.ru" tvg-logo="" group-title="Movies",TV1000 Russian Kino Global
-http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-id="TVBozsikeHamburgHD.de" tvg-logo="" group-title="Music",TV Bozsike Hamburg HD (1080p)
 https://rtmp.radiobozsike.com/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalEurope.es" tvg-logo="" group-title="Undefined",TVE Internacional Europe (576p)
