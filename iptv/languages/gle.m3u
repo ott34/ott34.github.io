@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Cula4.ie" tvg-logo="" group-title="Kids" user-agent="Win64",Cula4 (576p) [Not 24/7]
-#EXTVLCOPT:http-referrer=https://www.cula4.com
-#EXTVLCOPT:http-user-agent=Win64
-http://41.180.140.146:4200/bysid/2106
 #EXTINF:-1 tvg-id="EbS.be" tvg-logo="" group-title="Legislative",EBS (1080p)
 https://streams.prd.commavservices.eu/live/ebs/index.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be" tvg-logo="" group-title="Legislative",EBS Plus (1080p)
