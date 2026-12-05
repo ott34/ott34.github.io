@@ -11,8 +11,8 @@ https://alpha.tv.online.tm/hls/ch000.m3u8
 https://alpha.tv.online.tm/legacyhls/ch006.m3u8
 #EXTINF:-1 tvg-id="Badakhshon.tj" tvg-logo="" group-title="General",Badakhshon (576p)
 http://185.121.1.163:8083/Badakhshon/index.m3u8
-#EXTINF:-1 tvg-id="Balapan.kz" tvg-logo="" group-title="Kids",Balapan TV
-https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 tvg-id="BalapanInternational.kz" tvg-logo="" group-title="Kids",Balapan International (1080p)
+https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-id="BIZCinema.uz" tvg-logo="" group-title="Movies",BIZ Cinema (1080p)
 https://stream8.cinerama.uz/1213/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BIZTV.uz" tvg-logo="" group-title="Entertainment",BIZ TV (1080p)
@@ -86,6 +86,8 @@ https://dash2.antik.sk/live/test_qazaq_tv_tizen/playlist.m3u8
 https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TaraqqiyotTV.uz" tvg-logo="" group-title="General",Taraqqiyot TV (1080p)
 https://stream8.cinerama.uz/1204/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="TDK42.kz" tvg-logo="" group-title="Undefined",TDK 42 (720p)
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Toshkent.uz" tvg-logo="" group-title="General",Toshkent (576p)
 https://stream8.cinerama.uz/1003/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 tvg-id="TurkmenOwazy.tm" tvg-logo="" group-title="Music",Türkmen Owazy (406p) [Not 24/7]
